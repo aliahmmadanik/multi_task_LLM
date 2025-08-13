@@ -24,7 +24,7 @@
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/aliahmmadanik/multi_task_LLM
 cd llm_project
 
 # Install dependencies
